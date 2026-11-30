@@ -1,5 +1,5 @@
 {
-  "last_updated": 1796029466,
+  "last_updated": 1796077415,
   "wallets": [
     {
       "label": "Dev wallet 1",
@@ -71,7 +71,7 @@
         "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
         "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs"
       ],
-      "last_active": 1796029443,
+      "last_active": 1796077395,
       "positions": {},
       "realized_pnl_usd": 0.0
     }
@@ -90,14 +90,44 @@
     "count": 2835,
     "up_count": 613,
     "total_change_pct": -155586.29928175083,
-    "rug": 3804,
+    "rug": 3807,
     "doing_well": 67,
     "steady": 31,
     "fading": 85
   },
-  "learning_insight": "Coins that rugged averaged SAFETY 80; coins that did well averaged SAFETY 90.",
+  "learning_insight": "Coins that rugged averaged SAFETY 80; coins that did well averaged SAFETY 91.",
   "settings": {},
   "recent_alerts": [
+    {
+      "ts": 1796077407,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Datacat (Datacat) turned out to be a rug \u2014 liquidity dropped 100% over 24h."
+    },
+    {
+      "ts": 1796077405,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Bedlington Terrier Coin (BTC) turned out to be a rug \u2014 liquidity dropped 66% over 24h."
+    },
+    {
+      "ts": 1796077401,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Linglong (\u51cc\u9f99) turned out to be a rug \u2014 liquidity dropped 78% over 24h."
+    },
+    {
+      "ts": 1796077399,
+      "type": "scanner",
+      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\nFORTNITE INFINITE (INFINITE)\nOpportunity: 81/100\n\nMOMENTUM     100\nSAFETY       75\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$22,812, 95 min since pool creation\n\u2022 Up +79% in the last hour, ~$45,519 in 24h volume (2.0x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Moderate, 25/100):\n\u2022 top 10 holders own 66% of supply (concentrated)\n\nCA: 8LaqcMey9ekjo3sEzWmE8upNtRzg2ioxT5Y5hLDrYD2s\nhttps://dexscreener.com/solana/8LaqcMey9ekjo3sEzWmE8upNtRzg2ioxT5Y5hLDrYD2s\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
+    },
+    {
+      "ts": 1796077398,
+      "type": "scanner",
+      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 INTERESTING\nChief Executive Cat (CEO)\nOpportunity: 76/100\n\nMOMENTUM     100\nSAFETY       60\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$48,031, 64 min since pool creation\n\u2022 Up +110% in the last hour, ~$170,326 in 24h volume (3.5x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Moderate, 40/100):\n\u2022 top 10 holders own 72% of supply (very concentrated)\n\nCA: 2p2cn9Bg2VNq6yc1i5CaPaRXnrbdoRcsNgEbJCDVwTLT\nhttps://dexscreener.com/solana/2p2cn9Bg2VNq6yc1i5CaPaRXnrbdoRcsNgEbJCDVwTLT\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
+    },
+    {
+      "ts": 1796077396,
+      "type": "wallet",
+      "message": "\ud83d\udcb0 SWAP DETECTED\nWallet: Dev wallet 1 (5CEb...SPAG)\nSwapped: MUSK4 -> STONK\nTrade size: unknown\nBought token: STONK (STONK)\nCA: 6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx\nhttps://solscan.io/tx/2swmk6q9bbKsWd98tvGc4PsczUuqB3HQ79qYFzYtDRw7zWLqfWti4LZAvJu2Uewh84Y1TvA8Mt6753B4bPrw4Mw6"
+    },
     {
       "ts": 1796029466,
       "type": "outcome",
@@ -317,36 +347,6 @@
       "ts": 1795977566,
       "type": "outcome",
       "message": "\ud83d\udfe0 Linglong (\u51cc\u9f99) is fading \u2014 down 58% so far."
-    },
-    {
-      "ts": 1795977564,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Linglong (\u51cc\u9f99) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1795977563,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Linglong (\u51cc\u9f99) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1795977560,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Palace Zoff (ZOFF) turned out to be a rug \u2014 liquidity dropped 94% over 24h."
-    },
-    {
-      "ts": 1795977559,
-      "type": "outcome",
-      "message": "\ud83d\udd34 motionmkts.com (motion) turned out to be a rug \u2014 liquidity dropped 100% over 24h."
-    },
-    {
-      "ts": 1795977558,
-      "type": "scanner",
-      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\nDatacat (Datacat)\nOpportunity: 86/100\n\nMOMENTUM     100\nSAFETY       90\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$28,586, 93 min since pool creation\n\u2022 Up +236% in the last hour, ~$93,405 in 24h volume (3.3x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Low, 10/100):\n\u2022 top 10 holders own 47% of supply\n\nCA: HWrA2HTYrDNH56DFYa3u47iYT5RWCEkpcobxZ1G5NBpT\nhttps://dexscreener.com/solana/HWrA2HTYrDNH56DFYa3u47iYT5RWCEkpcobxZ1G5NBpT\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
-    },
-    {
-      "ts": 1795977555,
-      "type": "wallet",
-      "message": "\ud83d\udcb0 SWAP DETECTED\nWallet: Dev wallet 1 (5CEb...SPAG)\nSwapped: 0.1258 SOL (~$9.09) -> STONK\nTrade size: ~$9.09\nBought token: STONK (STONK)\nCA: 6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx\nhttps://solscan.io/tx/4CZYjkCp25nBxmZhGQK9SD4oFyaUHRpx2jAsi2ecQx5CbcB2niJ9fTipqHh1FSrP9L2jk8aEzyukUhNRdAebu9Az"
     }
   ]
 }
