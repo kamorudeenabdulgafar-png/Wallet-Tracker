@@ -1,18 +1,5 @@
 [
   {
-    "name": "GTA6",
-    "symbol": "GTA 6 Coin",
-    "category": "rug",
-    "change_pct": -89.4,
-    "breakdown": {
-      "MOMENTUM": 49,
-      "SAFETY": 100,
-      "LIQUIDITY": 88,
-      "SMART MONEY": 0
-    },
-    "ts": 1793586809
-  },
-  {
     "name": "NutCoin",
     "symbol": "NUT",
     "category": "rug",
@@ -3898,5 +3885,18 @@
       "SMART MONEY": 0
     },
     "ts": 1796477175
+  },
+  {
+    "name": "Minerva",
+    "symbol": "MRV",
+    "category": "rug",
+    "change_pct": -100.0,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 60,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "ts": 1796505824
   }
 ]
