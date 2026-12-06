@@ -1,21 +1,4 @@
 {
-  "HWrA2HTYrDNH56DFYa3u47iYT5RWCEkpcobxZ1G5NBpT": {
-    "name": "Datacat",
-    "symbol": "Datacat",
-    "flagged_ts": 1795977558,
-    "liquidity_at_flag": 28586.476904564348,
-    "breakdown": {
-      "MOMENTUM": 100,
-      "SAFETY": 90,
-      "LIQUIDITY": 100,
-      "SMART MONEY": 0
-    },
-    "checkpoints_done": [
-      "60m",
-      "240m",
-      "1440m"
-    ]
-  },
   "G1YxQ9oQgELW6WVG8UJczeKZ6uEMs9cFDriooejBW2fd": {
     "name": "Optimus",
     "symbol": "Optimus",
@@ -1355,7 +1338,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "CgKEyNgiWdZtyEm5UbTcfJRnRjP3MbeiTMbEsnwku9ow": {
@@ -1577,7 +1561,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "2JGWKLZykz9vSg7bs2yg4jJuo2VgwL1sk9ywQ1hugSn7": {
     "name": "Quantum Resistant Ledger",
@@ -1590,7 +1577,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "6pxMgLgeNxnvhm6kG1nkp8kFsuMRAVcdedPgEqtAo5j9": {
     "name": "The Odyssean Bear",
@@ -1603,13 +1593,123 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "EtsfuMRCmqnuk6a3vboaK7NbmZWM4KYWTNkHmd3v8sqV": {
     "name": "p=nis",
     "symbol": "P=NIS",
     "flagged_ts": 1796554131,
     "liquidity_at_flag": 43398.35069355188,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
+  },
+  "4rfZSUjvZzbAqePKRL1wzkGrxt56CueM2dibsfxGmaGL": {
+    "name": "GTA VI",
+    "symbol": "GTA6",
+    "flagged_ts": 1796583308,
+    "liquidity_at_flag": 18662.5832212572,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 93,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "EhxQyc4uLMYqco1VaFPrrmEmC1iWKQH7qeRZntMhf4rP": {
+    "name": "the boy who saved crypto",
+    "symbol": "Clavicular",
+    "flagged_ts": 1796583308,
+    "liquidity_at_flag": 16525.625510930957,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 83,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "A2tGq28eaaCijTw69Z4c8mfu5S1scd8UpGQnCVfX7zx6": {
+    "name": "Quantum Resistant Ledger",
+    "symbol": "QRL",
+    "flagged_ts": 1796583309,
+    "liquidity_at_flag": 31131.181506315632,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "JED9yAgHxPWWYR5ZgaLk1a4Nj4C71iC4GUmesQXohdzY": {
+    "name": "Warren Edward Buffett",
+    "symbol": "Buffett",
+    "flagged_ts": 1796583310,
+    "liquidity_at_flag": 22266.833089680564,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "Y67cw76hoTwDHH4vkLJBABR2CyXjPWzorgENGZwv6qf": {
+    "name": "Quantum Cracker Fly",
+    "symbol": "FLY",
+    "flagged_ts": 1796583311,
+    "liquidity_at_flag": 58713.73648030702,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump": {
+    "name": "New York Slut Exchange",
+    "symbol": "NYSE",
+    "flagged_ts": 1796583312,
+    "liquidity_at_flag": 28558.892735197776,
+    "breakdown": {
+      "MOMENTUM": 69,
+      "SAFETY": 100,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "rCTZdA2M9H5ySxSfV6QNBbp9qWZk8tjm6wJehy1eseq": {
+    "name": "Pois",
+    "symbol": "Pois",
+    "flagged_ts": 1796583312,
+    "liquidity_at_flag": 53019.867824672154,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "DfFKvBqeFLS96vtdLJw6qzykjonCYtBTxrkv3tk93KXw": {
+    "name": "Post-Quantum Cat",
+    "symbol": "PQC",
+    "flagged_ts": 1796583313,
+    "liquidity_at_flag": 40306.97864542385,
     "breakdown": {
       "MOMENTUM": 100,
       "SAFETY": 90,
