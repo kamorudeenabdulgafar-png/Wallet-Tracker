@@ -1,5 +1,5 @@
 {
-  "last_updated": 1796604572,
+  "last_updated": 1796634226,
   "wallets": [
     {
       "label": "Dev wallet 1",
@@ -71,7 +71,7 @@
         "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
         "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs"
       ],
-      "last_active": 1796604552,
+      "last_active": 1796634208,
       "positions": {},
       "realized_pnl_usd": 0.0
     }
@@ -90,14 +90,84 @@
     "count": 2835,
     "up_count": 613,
     "total_change_pct": -155586.29928175083,
-    "rug": 3828,
+    "rug": 3830,
     "doing_well": 67,
     "steady": 31,
     "fading": 85
   },
-  "learning_insight": "Coins that rugged averaged SAFETY 81; coins that did well averaged SAFETY 92.",
+  "learning_insight": "Coins that rugged averaged SAFETY 82; coins that did well averaged SAFETY 92.",
   "settings": {},
   "recent_alerts": [
+    {
+      "ts": 1796634226,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Warren Edward Buffett (Buffett) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1796634226,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Warren Edward Buffett (Buffett) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1796634225,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Catecoin (CATE) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1796634224,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Catecoin (CATE) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1796634223,
+      "type": "outcome",
+      "message": "\ud83d\udd34 \u30ad\u30dc\u30a6 (Kibo) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1796634223,
+      "type": "outcome",
+      "message": "\ud83d\udd34 \u30ad\u30dc\u30a6 (Kibo) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1796634222,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Singularity Protocol (ARC) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1796634221,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Singularity Protocol (ARC) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1796634221,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Quantum Resistant Ledger (QRL) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1796634220,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Quantum Resistant Ledger (QRL) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1796634217,
+      "type": "outcome",
+      "message": "\ud83d\udd34 X Money (X Money) turned out to be a rug \u2014 liquidity dropped 100% over 24h."
+    },
+    {
+      "ts": 1796634216,
+      "type": "outcome",
+      "message": "\ud83d\udd34 FIGHT (FIGHT) turned out to be a rug \u2014 liquidity dropped 94% over 24h."
+    },
+    {
+      "ts": 1796634211,
+      "type": "scanner",
+      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 INTERESTING\nChinese WIF (\u9762\u9762)\nOpportunity: 76/100\n\nMOMENTUM     100\nSAFETY       60\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$41,324, 74 min since pool creation\n\u2022 Up +169% in the last hour, ~$1,042,083 in 24h volume (25.2x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Moderate, 40/100):\n\u2022 top 10 holders own 81% of supply (very concentrated)\n\nCA: 6xQJ7t81AJsXxXoCJ3pSzH5pazZqxkhS5jwwYSa5x3Dq\nhttps://dexscreener.com/solana/6xQJ7t81AJsXxXoCJ3pSzH5pazZqxkhS5jwwYSa5x3Dq\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
+    },
+    {
+      "ts": 1796634209,
+      "type": "wallet",
+      "message": "\ud83d\udcb0 SWAP DETECTED\nWallet: Dev wallet 1 (5CEb...SPAG)\nSwapped: FRONTIER -> STONK\nTrade size: unknown\nBought token: STONK (STONK)\nCA: 6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx\nhttps://solscan.io/tx/5Q4fUsUCrGjAaVN7MkzRDcw4LeRsBdnenJ6tWkvodvAoL65NyqJNLbj8GWiW8e9Dno8nW1HJ4fd25RVsvgEXEAVh"
+    },
     {
       "ts": 1796604572,
       "type": "outcome",
@@ -277,76 +347,6 @@
       "ts": 1796583312,
       "type": "scanner",
       "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\nPois (Pois)\nOpportunity: 86/100\n\nMOMENTUM     100\nSAFETY       90\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$53,020, 106 min since pool creation\n\u2022 Up +128% in the last hour, ~$235,140 in 24h volume (4.4x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Low, 10/100):\n\u2022 top 10 holders own 46% of supply\n\nCA: rCTZdA2M9H5ySxSfV6QNBbp9qWZk8tjm6wJehy1eseq\nhttps://dexscreener.com/solana/rCTZdA2M9H5ySxSfV6QNBbp9qWZk8tjm6wJehy1eseq\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
-    },
-    {
-      "ts": 1796583312,
-      "type": "scanner",
-      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 INTERESTING\nNew York Slut Exchange (NYSE)\nOpportunity: 79/100\n\nMOMENTUM     69\nSAFETY       100\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$28,559, 104 min since pool creation\n\u2022 Up +46% in the last hour, ~$255,526 in 24h volume (8.9x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Low, 0/100):\n\u2022 No major red flags found\n\nCA: FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump\nhttps://dexscreener.com/solana/FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
-    },
-    {
-      "ts": 1796583311,
-      "type": "scanner",
-      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\nQuantum Cracker Fly (FLY)\nOpportunity: 86/100\n\nMOMENTUM     100\nSAFETY       90\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$58,714, 92 min since pool creation\n\u2022 Up +144% in the last hour, ~$190,051 in 24h volume (3.2x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Low, 10/100):\n\u2022 top 10 holders own 43% of supply\n\nCA: Y67cw76hoTwDHH4vkLJBABR2CyXjPWzorgENGZwv6qf\nhttps://dexscreener.com/solana/Y67cw76hoTwDHH4vkLJBABR2CyXjPWzorgENGZwv6qf\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
-    },
-    {
-      "ts": 1796583310,
-      "type": "scanner",
-      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\nWarren Edward Buffett (Buffett)\nOpportunity: 81/100\n\nMOMENTUM     100\nSAFETY       75\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$22,267, 79 min since pool creation\n\u2022 Up +71% in the last hour, ~$117,071 in 24h volume (5.3x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Moderate, 25/100):\n\u2022 top 10 holders own 59% of supply (concentrated)\n\nCA: JED9yAgHxPWWYR5ZgaLk1a4Nj4C71iC4GUmesQXohdzY\nhttps://dexscreener.com/solana/JED9yAgHxPWWYR5ZgaLk1a4Nj4C71iC4GUmesQXohdzY\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
-    },
-    {
-      "ts": 1796583309,
-      "type": "scanner",
-      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\nQuantum Resistant Ledger (QRL)\nOpportunity: 81/100\n\nMOMENTUM     100\nSAFETY       75\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$31,131, 69 min since pool creation\n\u2022 Up +196% in the last hour, ~$102,119 in 24h volume (3.3x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Moderate, 25/100):\n\u2022 top 10 holders own 55% of supply (concentrated)\n\nCA: A2tGq28eaaCijTw69Z4c8mfu5S1scd8UpGQnCVfX7zx6\nhttps://dexscreener.com/solana/A2tGq28eaaCijTw69Z4c8mfu5S1scd8UpGQnCVfX7zx6\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
-    },
-    {
-      "ts": 1796583308,
-      "type": "scanner",
-      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 INTERESTING\nthe boy who saved crypto (Clavicular)\nOpportunity: 78/100\n\nMOMENTUM     100\nSAFETY       75\nLIQUIDITY    83\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$16,526, 64 min since pool creation\n\u2022 Up +216% in the last hour, ~$103,238 in 24h volume (6.2x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Moderate, 25/100):\n\u2022 top 10 holders own 58% of supply (concentrated)\n\nCA: EhxQyc4uLMYqco1VaFPrrmEmC1iWKQH7qeRZntMhf4rP\nhttps://dexscreener.com/solana/EhxQyc4uLMYqco1VaFPrrmEmC1iWKQH7qeRZntMhf4rP\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
-    },
-    {
-      "ts": 1796583308,
-      "type": "scanner",
-      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\nGTA VI (GTA6)\nOpportunity: 80/100\n\nMOMENTUM     100\nSAFETY       75\nLIQUIDITY    93\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$18,663, 64 min since pool creation\n\u2022 Up +287% in the last hour, ~$106,391 in 24h volume (5.7x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Moderate, 25/100):\n\u2022 top 10 holders own 52% of supply (concentrated)\n\nCA: 4rfZSUjvZzbAqePKRL1wzkGrxt56CueM2dibsfxGmaGL\nhttps://dexscreener.com/solana/4rfZSUjvZzbAqePKRL1wzkGrxt56CueM2dibsfxGmaGL\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
-    },
-    {
-      "ts": 1796583305,
-      "type": "wallet",
-      "message": "\ud83d\udcb0 SWAP DETECTED\nWallet: Dev wallet 1 (5CEb...SPAG)\nSwapped: RAY -> STONK\nTrade size: unknown\nBought token: STONK (STONK)\nCA: 6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx\nhttps://solscan.io/tx/dSZCjqocbbR9X7KDgcgU943fk83YUVp5W3zvYyd6hDS55eDF62xY9kjHVXUwugZG3K4CTF4T2To4ZFJJ74PzWST"
-    },
-    {
-      "ts": 1796554146,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Claudia (CLAUDIA) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1796554146,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Claudia (CLAUDIA) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1796554143,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Datacat (Datacat) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1796554143,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Datacat (Datacat) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1796554142,
-      "type": "outcome",
-      "message": "\ud83d\udd34 \u30ad\u30dc\u30a6 (Kibo) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1796554141,
-      "type": "outcome",
-      "message": "\ud83d\udd34 \u30ad\u30dc\u30a6 (Kibo) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1796554140,
-      "type": "outcome",
-      "message": "\ud83d\udd34 gold\u9ec4\u91d1 (Gold) is dropping fast \u2014 down 100%, may be rugging."
     }
   ]
 }
