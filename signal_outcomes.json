@@ -1491,7 +1491,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "4buNBkKxV3ZWDvPHK5XSNKGuU6UT2cG8kpr7e5Eg2Z6o": {
@@ -1507,7 +1508,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "2KC4CH5occh8YzTQzHmg2ysdZCsDsBu68FxFMDEhCKNY": {
@@ -1523,7 +1525,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "9noKoUo4VDqzvJmErj3VZUDzQ98iGTKtbyQsWpws7LYi": {
@@ -1539,7 +1542,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "33ADs83XLTytd3y9yuCsbqTiVvbhXCe8RehLSYcAiJUe": {
@@ -1555,7 +1559,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "6xQJ7t81AJsXxXoCJ3pSzH5pazZqxkhS5jwwYSa5x3Dq": {
@@ -1582,6 +1587,87 @@
     "breakdown": {
       "MOMENTUM": 100,
       "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
+  },
+  "4SGhZYE2hm5NSW8UrmZMctJUqVhshDc8aQMJkknDuMc3": {
+    "name": "\u30ad\u30dc\u30a6",
+    "symbol": "Kibo",
+    "flagged_ts": 1796716401,
+    "liquidity_at_flag": 22434.506903181173,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "FrUHRqTW5ptRHA8cGmQh9rV2iZBVaz7TnTe19FfswT5p": {
+    "name": "Zap Labs",
+    "symbol": "ZAP",
+    "flagged_ts": 1796716402,
+    "liquidity_at_flag": 27049.388578837377,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "7YGGSKVy7pnyJMvmBsrd6fvBTwokwDHxk6H52KQqrD5R": {
+    "name": "Callout World Record",
+    "symbol": "Callout",
+    "flagged_ts": 1796716403,
+    "liquidity_at_flag": 23528.230789649664,
+    "breakdown": {
+      "MOMENTUM": 88,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "CSKT9uuQ8mSbBqe1Mqiryvrs69wvVFmBinCSUjsyuG7s": {
+    "name": "Catecoin",
+    "symbol": "CATE",
+    "flagged_ts": 1796716404,
+    "liquidity_at_flag": 37388.15292262123,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "7QLy2JCDiRsmXAuQRhkiTe5kzLDMqzJMvGk478cWpump": {
+    "name": "GTA 6 Intel",
+    "symbol": "GTA 6",
+    "flagged_ts": 1796716405,
+    "liquidity_at_flag": 58126.58952201024,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 60,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "4xeikHdis3pDEdyjnQmTy6a7LweLGFYmUScBjeMhzBXo": {
+    "name": "gold\u9ec4\u91d1",
+    "symbol": "Gold",
+    "flagged_ts": 1796716407,
+    "liquidity_at_flag": 34904.29046373919,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
