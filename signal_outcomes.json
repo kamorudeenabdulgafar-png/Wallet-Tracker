@@ -1406,7 +1406,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "4SGhZYE2hm5NSW8UrmZMctJUqVhshDc8aQMJkknDuMc3": {
@@ -1516,7 +1517,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "4i1Myi22Ctnfj6C8GFfRjDM24ouKCggXfcMiz1ZS4usF": {
     "name": "Jensen Huang Coin",
@@ -1529,7 +1533,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "DCtAKAois5Ydyf7ffy7veuEQbzCcBF5CUZ8rh5Czr1tG": {
     "name": "Justice For Poppy",
@@ -1542,7 +1549,10 @@
       "LIQUIDITY": 89,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "DfYyL5ezvtB3M3QCSjrutmfchPYWS6KLhguWMkZycgTA": {
     "name": "Shitcoin",
@@ -1555,7 +1565,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "2Z6jiazhGG4645WsBV3AEGz4e3WeJZahjCqh71TTUuVZ": {
     "name": "Justice for Liang Jie Cai",
@@ -1568,7 +1581,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1": {
     "name": "Goji",
@@ -1581,13 +1597,97 @@
       "LIQUIDITY": 47,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "9fuLxLLeEZEybN3Ux2dA2z72kZspYRqcKxMkhknATwxr": {
     "name": "Post-Quantum Meme",
     "symbol": "?",
     "flagged_ts": 1796759748,
     "liquidity_at_flag": 29050.207707038287,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
+  },
+  "HYZeNCZN33paJfvFMKu5nQMnsX6USGLNS49ZmxavjnqM": {
+    "name": "American Crypto Reserve",
+    "symbol": "ACR",
+    "flagged_ts": 1796790540,
+    "liquidity_at_flag": 101453.12803051347,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 60,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "2xJpYhmHFLRKCQwKWEys1zcgRqwTGhZXEfFJb1B5YYT9": {
+    "name": "Hearing Rumors",
+    "symbol": "RUMORS",
+    "flagged_ts": 1796790541,
+    "liquidity_at_flag": 18432.851161331047,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 92,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "3U7QmrtxqiXHkAL73Mahi5WeU6xRvgSZ8HMF8UT2DHxb": {
+    "name": "So Did Jesus",
+    "symbol": "Jesus",
+    "flagged_ts": 1796790542,
+    "liquidity_at_flag": 23676.80460637666,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "6ZLZ9C5181jXcA2bKe9y86rLoUpSwTYWuTyR5LAin7cK": {
+    "name": "AI Agent Army",
+    "symbol": "AGENT",
+    "flagged_ts": 1796790544,
+    "liquidity_at_flag": 23464.183979696245,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "B9vz6oi8dEhJ4kr2xGLH1oFDMPKEa3uepz9fKwzspump": {
+    "name": "Saturn",
+    "symbol": "Saturn",
+    "flagged_ts": 1796790545,
+    "liquidity_at_flag": 23955.88184691535,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "3QdDL7F8pvx381DVcySbZY8mV94WpdFnGme3vDhibL7g": {
+    "name": "NEW",
+    "symbol": "NEW",
+    "flagged_ts": 1796790545,
+    "liquidity_at_flag": 45928.22996707887,
     "breakdown": {
       "MOMENTUM": 100,
       "SAFETY": 90,
