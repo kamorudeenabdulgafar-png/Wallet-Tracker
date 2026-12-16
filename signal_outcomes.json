@@ -930,7 +930,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "7Yju2xfBdCQy8xR8GSmSVCLweA5tEbTBTS9577Z96uf3": {
@@ -946,7 +947,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "VVUbdM8PCr5dx7gD2CUQirXt2xLQ382B6aFTKRa1vWj": {
@@ -962,7 +964,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump": {
@@ -976,7 +979,10 @@
       "LIQUIDITY": 49,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "2qQuvG3uFCyajqpzg8Ky4i4zf9AfkvLbUVfTA2mfh4Pd": {
     "name": "CN RDJ",
@@ -989,7 +995,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "EJW7xL4HUCpZACuaw4oF4mjnr5rcQWt3ZFDHV84tBAxp": {
     "name": "OrdiLink",
@@ -1002,7 +1011,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "CnaE8yTW63yK6hpN9ek1j8KJReieuRT17vsZwJFuSqMW": {
     "name": "Avengers: Doomsday",
@@ -1012,6 +1024,74 @@
     "breakdown": {
       "MOMENTUM": 100,
       "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
+  },
+  "HtqVVNCMyf2Wdwi6J7rg2eYNC9gqn1RrYPLSjEw1SJDT": {
+    "name": "apewithgun",
+    "symbol": "gun",
+    "flagged_ts": 1797442159,
+    "liquidity_at_flag": 15859.278267312733,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 60,
+      "LIQUIDITY": 79,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "Fv98Kdk4hT5jcDXiLcP4BrwxoaVzRrwcySHrahkrZAm3": {
+    "name": "Xmas",
+    "symbol": "Xmas",
+    "flagged_ts": 1797442161,
+    "liquidity_at_flag": 56600.754313869125,
+    "breakdown": {
+      "MOMENTUM": 96,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "482yDSYQ6TqDL45J5ut94CZRe2LGh688qvKKjGWNpump": {
+    "name": "just a rock",
+    "symbol": "rock",
+    "flagged_ts": 1797442162,
+    "liquidity_at_flag": 48905.97788882765,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 100,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "AoKxYinSyP96XCW1xq3KNRHPFbfw4EKUD7e8uGAfrMJj": {
+    "name": "Doctor Doom",
+    "symbol": "DoctorDoom",
+    "flagged_ts": 1797442164,
+    "liquidity_at_flag": 28270.733013216697,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "7av644SPgadn1gVYtUW8zHfym9dLedwNt7TQ4Xqnpump": {
+    "name": "Kim Mani",
+    "symbol": "KimMani",
+    "flagged_ts": 1797442166,
+    "liquidity_at_flag": 29585.346321855573,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 60,
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
