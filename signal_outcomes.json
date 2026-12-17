@@ -981,7 +981,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "26bjHxXWe7MpLGPbSrGk39LVRGLDf83vr3chdCKYtwpP": {
@@ -997,7 +998,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "HsSYHxV2kw26J9Mrsc9dxQsY4eSSA4NK6ofBv6iX7ZcZ": {
@@ -1013,7 +1015,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "EJFDEWsDB7GcJy4ScRuNjfcPWbztyVvGHz4E6NzmRX2p": {
@@ -1029,7 +1032,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "HEmKedR9HxJC4EmXuyecdmRBHnfwdZXbuqajqyuZKak5": {
@@ -1045,7 +1049,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY": {
@@ -1061,7 +1066,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "8rvBqwuaui3Y7pf2bfRDhNi2TeBXDPT3hRbxQKrZpNCr": {
@@ -1077,7 +1083,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "8LUNBfFpkDEHHGafnPoPBTT1RRQpkjLVT9joLa9r5y3s": {
@@ -1093,7 +1100,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "5kevDo9e1jVR2w6xAtEqX6MuUvevrPEjhtwxo68F8CCR": {
@@ -1427,7 +1435,9 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m"
+    ]
   },
   "54wgJuJcxdD1HQhYRZaJAP7Gp8KoGyp58LVpzxN7ojeJ": {
     "name": "Nekocoin",
@@ -1440,7 +1450,9 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m"
+    ]
   },
   "3fgkgqHanXxAZeU4VrCQxqahJ6iXBdY5zhtwYoibpump": {
     "name": "Claude the Golden Retriever",
@@ -1453,7 +1465,9 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m"
+    ]
   },
   "bKvLuJ3BBwg7w3z4ispzdivgqiYwvMGVJc4hhJGV4Sg": {
     "name": "A Merry Christmas",
@@ -1466,7 +1480,9 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m"
+    ]
   },
   "AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump": {
     "name": "Doctor Doom",
@@ -1476,6 +1492,73 @@
     "breakdown": {
       "MOMENTUM": 48,
       "SAFETY": 100,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": [
+      "60m"
+    ]
+  },
+  "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump": {
+    "name": "effective optimism",
+    "symbol": "e/opt",
+    "flagged_ts": 1797551743,
+    "liquidity_at_flag": 11488.866779779837,
+    "breakdown": {
+      "MOMENTUM": 90,
+      "SAFETY": 90,
+      "LIQUIDITY": 57,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "BKxkxeDgTSpfdRfhxSagRAUSvPfDqaK85EBrMYo982Xd": {
+    "name": "A Merry Christmas",
+    "symbol": "AMC",
+    "flagged_ts": 1797551744,
+    "liquidity_at_flag": 30511.96248719276,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "3pFhYK2maQYyVfuNJDs6FgutLPaMhfvR6PbZco5ppump": {
+    "name": "Effective Optimism",
+    "symbol": "E/OPT",
+    "flagged_ts": 1797551745,
+    "liquidity_at_flag": 26794.791208733368,
+    "breakdown": {
+      "MOMENTUM": 75,
+      "SAFETY": 100,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "26bac63r4WDK1chpuCX5epg7RoCntNEzwML77j8KpC7p": {
+    "name": "MIMICOIN",
+    "symbol": "MIMI",
+    "flagged_ts": 1797551747,
+    "liquidity_at_flag": 45428.01043302378,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "DCAE4ZfEVXhGgeojyCXtWWz73WnYDCb67sZWTcU1on2V": {
+    "name": "apeonx",
+    "symbol": "X",
+    "flagged_ts": 1797551748,
+    "liquidity_at_flag": 70242.3740290186,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
