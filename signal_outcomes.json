@@ -1236,7 +1236,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "54wgJuJcxdD1HQhYRZaJAP7Gp8KoGyp58LVpzxN7ojeJ": {
@@ -1252,7 +1253,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "3fgkgqHanXxAZeU4VrCQxqahJ6iXBdY5zhtwYoibpump": {
@@ -1268,7 +1270,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "bKvLuJ3BBwg7w3z4ispzdivgqiYwvMGVJc4hhJGV4Sg": {
@@ -1284,7 +1287,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump": {
@@ -1300,7 +1304,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump": {
@@ -1618,7 +1623,9 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m"
+    ]
   },
   "2AQyxQd1kQPRFcmB7VSAo3WsCsszUSsKodXeBfSr5WG1": {
     "name": "Sakura",
@@ -1631,7 +1638,9 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m"
+    ]
   },
   "C7tydRQtMpHGE5N3nETfPFA1QxEzzR2nRWEkkWGDLoHF": {
     "name": "FRAGG",
@@ -1644,7 +1653,9 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m"
+    ]
   },
   "9ir3zBKUFCanCnMCMVJenEn8gRsLgExL8paULSGe1jf3": {
     "name": "Claudia",
@@ -1655,6 +1666,112 @@
       "MOMENTUM": 100,
       "SAFETY": 75,
       "LIQUIDITY": 90,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": [
+      "60m"
+    ]
+  },
+  "DjvLfFtWdMT3nr3XxJeh31fsuZm71vfMEDzwwK6uGGzj": {
+    "name": "copper inu",
+    "symbol": "COPPERINU",
+    "flagged_ts": 1797637753,
+    "liquidity_at_flag": 33217.31587768762,
+    "breakdown": {
+      "MOMENTUM": 92,
+      "SAFETY": 60,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "FndHxZ6Wthp4dEd63W7cep32Exfd5srcEEmAH2vXW33R": {
+    "name": "Quantum Resistant Ledger",
+    "symbol": "QRL",
+    "flagged_ts": 1797637754,
+    "liquidity_at_flag": 44495.61077869747,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "E7KfsFD21rnt3KPrQPgWAwqMapNgvbniWjXQ9xwBw6MK": {
+    "name": "WoW Token",
+    "symbol": "WoW",
+    "flagged_ts": 1797637755,
+    "liquidity_at_flag": 52011.20053794606,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "5Xa5xcJrYKzrpcq4Tcb5CLXvHF1js1qWKYAmbRtDx1Mb": {
+    "name": "Blanda",
+    "symbol": "Blanda",
+    "flagged_ts": 1797637757,
+    "liquidity_at_flag": 44874.235824647214,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "GSjezPr3CSUS3LGHgSgPSL81yy5wfmc4dT6ueciHqRZ5": {
+    "name": "Hassha",
+    "symbol": "HASH",
+    "flagged_ts": 1797637758,
+    "liquidity_at_flag": 41828.909720530726,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "4Ye2g4ZdQA527ftS6VH8TyHKAn8MxzSrnPxqVtBeP1t4": {
+    "name": "Artificial Golden Intelligence",
+    "symbol": "AGI",
+    "flagged_ts": 1797637759,
+    "liquidity_at_flag": 42242.26192926391,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "9HL2QeAMNjZP4zW54NyVSEFvQ18unEWSHMzps429B82q": {
+    "name": "MIMICOIN",
+    "symbol": "MIMI",
+    "flagged_ts": 1797637759,
+    "liquidity_at_flag": 42709.62584525691,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "HSupnEnutGtJw24udHhaqNwczg9vD8MjY1Xyb1UM93E3": {
+    "name": "Pudgy Penguins",
+    "symbol": "PENGU",
+    "flagged_ts": 1797637760,
+    "liquidity_at_flag": 64243.41408450053,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
     "checkpoints_done": []
