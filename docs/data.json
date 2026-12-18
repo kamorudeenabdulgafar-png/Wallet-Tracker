@@ -1,5 +1,5 @@
 {
-  "last_updated": 1797610023,
+  "last_updated": 1797625731,
   "wallets": [
     {
       "label": "Dev wallet 1",
@@ -9,9 +9,9 @@
   "wallet_stats": {
     "5CEbueQnq1Ym2uSSx2xXds3jQAqT1BDnkA59RZobSPAG": {
       "label": "Dev wallet 1",
-      "buy_count": 615,
+      "buy_count": 617,
       "sell_count": 300,
-      "total_buy_usd": 16199.319389344662,
+      "total_buy_usd": 16217.849882879033,
       "total_sell_usd": 0.0,
       "tokens_traded": [
         "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
@@ -71,7 +71,7 @@
         "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
         "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs"
       ],
-      "last_active": 1797587974,
+      "last_active": 1797625711,
       "positions": {},
       "realized_pnl_usd": 0.0
     }
@@ -90,14 +90,144 @@
     "count": 2835,
     "up_count": 613,
     "total_change_pct": -155586.29928175083,
-    "rug": 3880,
-    "doing_well": 67,
+    "rug": 3886,
+    "doing_well": 68,
     "steady": 32,
     "fading": 87
   },
-  "learning_insight": "Coins that rugged averaged MOMENTUM 95; coins that did well averaged MOMENTUM 85.",
+  "learning_insight": "Coins that rugged averaged LIQUIDITY 96; coins that did well averaged LIQUIDITY 86.",
   "settings": {},
   "recent_alerts": [
+    {
+      "ts": 1797625730,
+      "type": "outcome",
+      "message": "\ud83d\udd34 \u50cf\u7d20\u8c37 (pixel) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1797625729,
+      "type": "outcome",
+      "message": "\ud83d\udd34 \u50cf\u7d20\u8c37 (pixel) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1797625728,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Gemification (Gem) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1797625728,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Gemification (Gem) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1797625727,
+      "type": "outcome",
+      "message": "\ud83d\udd34 MIMICOIN (MIMI) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1797625726,
+      "type": "outcome",
+      "message": "\ud83d\udd34 MIMICOIN (MIMI) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1797625725,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Effective Optimism (e/opt) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1797625724,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Effective Optimism (e/opt) is dropping fast \u2014 down 100%, may be rugging."
+    },
+    {
+      "ts": 1797625723,
+      "type": "outcome",
+      "message": "\ud83d\udd34 HKYLKLmt7GEHGjCZh2y1EWbEmvxYdDK5cibVBXfLpump (Intismeran) turned out to be a rug \u2014 liquidity dropped 100% over 24h."
+    },
+    {
+      "ts": 1797625722,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Trump vs Epstein (TRUMP EPSTEIN) turned out to be a rug \u2014 liquidity dropped 96% over 24h."
+    },
+    {
+      "ts": 1797625721,
+      "type": "outcome",
+      "message": "\ud83d\udd34 \u4e3b\u89d2\u8363\u6893\u6749 (\u8363\u6893\u6749) turned out to be a rug \u2014 liquidity dropped 100% over 24h."
+    },
+    {
+      "ts": 1797625720,
+      "type": "outcome",
+      "message": "\ud83d\udfe2 HumanityOS (HOS) did really well \u2014 liquidity up 68% after 24h!"
+    },
+    {
+      "ts": 1797625719,
+      "type": "outcome",
+      "message": "\ud83d\udd34 Pino (PINO) turned out to be a rug \u2014 liquidity dropped 100% over 24h."
+    },
+    {
+      "ts": 1797625717,
+      "type": "outcome",
+      "message": "\ud83d\udd34 A Horse Everyday (Horse) turned out to be a rug \u2014 liquidity dropped 91% over 24h."
+    },
+    {
+      "ts": 1797625716,
+      "type": "outcome",
+      "message": "\ud83d\udd34 raul (raul) turned out to be a rug \u2014 liquidity dropped 100% over 24h."
+    },
+    {
+      "ts": 1797625715,
+      "type": "scanner",
+      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 INTERESTING\nClaudia (CLAUDIA)\nOpportunity: 79/100\n\nMOMENTUM     100\nSAFETY       75\nLIQUIDITY    90\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$18,048, 75 min since pool creation\n\u2022 Up +86% in the last hour, ~$28,918 in 24h volume (1.6x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Moderate, 25/100):\n\u2022 top 10 holders own 64% of supply (concentrated)\n\nCA: 9ir3zBKUFCanCnMCMVJenEn8gRsLgExL8paULSGe1jf3\nhttps://dexscreener.com/solana/9ir3zBKUFCanCnMCMVJenEn8gRsLgExL8paULSGe1jf3\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
+    },
+    {
+      "ts": 1797625714,
+      "type": "scanner",
+      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 INTERESTING\nFRAGG (FRAGG)\nOpportunity: 76/100\n\nMOMENTUM     100\nSAFETY       60\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$28,787, 65 min since pool creation\n\u2022 Up +106% in the last hour, ~$1,558,627 in 24h volume (54.1x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Moderate, 40/100):\n\u2022 top 10 holders own 95% of supply (very concentrated)\n\nCA: C7tydRQtMpHGE5N3nETfPFA1QxEzzR2nRWEkkWGDLoHF\nhttps://dexscreener.com/solana/C7tydRQtMpHGE5N3nETfPFA1QxEzzR2nRWEkkWGDLoHF\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
+    },
+    {
+      "ts": 1797625714,
+      "type": "scanner",
+      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\nSakura (SAKURA)\nOpportunity: 81/100\n\nMOMENTUM     100\nSAFETY       75\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$45,277, 64 min since pool creation\n\u2022 Up +353% in the last hour, ~$158,019 in 24h volume (3.5x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Moderate, 25/100):\n\u2022 top 10 holders own 51% of supply (concentrated)\n\nCA: 2AQyxQd1kQPRFcmB7VSAo3WsCsszUSsKodXeBfSr5WG1\nhttps://dexscreener.com/solana/2AQyxQd1kQPRFcmB7VSAo3WsCsszUSsKodXeBfSr5WG1\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
+    },
+    {
+      "ts": 1797625713,
+      "type": "scanner",
+      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\nHelp Me Save My Zoo (ZOO)\nOpportunity: 86/100\n\nMOMENTUM     100\nSAFETY       90\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$40,933, 64 min since pool creation\n\u2022 Up +878% in the last hour, ~$782,540 in 24h volume (19.1x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Low, 10/100):\n\u2022 top 10 holders own 39% of supply\n\nCA: 5xs3qKGfpNYBDUM6pQMiexUUKKJbvaFEoTQThkzT4rUP\nhttps://dexscreener.com/solana/5xs3qKGfpNYBDUM6pQMiexUUKKJbvaFEoTQThkzT4rUP\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
+    },
+    {
+      "ts": 1797625711,
+      "type": "wallet",
+      "message": "\ud83d\udcb0 SWAP DETECTED\nWallet: Dev wallet 1 (5CEb...SPAG)\nSwapped: USDC -> STONK\nTrade size: unknown\nBought token: STONK (STONK)\nCA: 6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx\nhttps://solscan.io/tx/3gspdKqcdbos2nYfGYh5nbgBqo9HzDJx1QMGPxQcByKA7de2E9UdDW1rJgtGWGRVySaiuyrbZF9zbbL7MPTqGNgf"
+    },
+    {
+      "ts": 1797625710,
+      "type": "wallet",
+      "message": "\ud83d\udcb0 SWAP DETECTED\nWallet: Dev wallet 1 (5CEb...SPAG)\nSwapped: DKNG -> STONK\nTrade size: unknown\nBought token: STONK (STONK)\nCA: 6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx\nhttps://solscan.io/tx/3yn2GHebBUAdd66ruuLbgwmPVrxnFnRRsa1VNhTm5nzB5YcBqXUYNoXFSaKmMo8aPUgjXULonm63HmaoE71ZArpL"
+    },
+    {
+      "ts": 1797625710,
+      "type": "wallet",
+      "message": "\ud83d\udcb0 SWAP DETECTED\nWallet: Dev wallet 1 (5CEb...SPAG)\nSwapped: FRONTIER -> STONK\nTrade size: unknown\nBought token: STONK (STONK)\nCA: 6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx\nhttps://solscan.io/tx/3pP3aLoQuJbRu3d3LcbZTV7yTGCqTkem4JfMeVA634pjs9mpyMhBRhUf1Jh838XrApkaRxjG6smQhTDuGUzZ8hG4"
+    },
+    {
+      "ts": 1797625709,
+      "type": "wallet",
+      "message": "\ud83d\udcb0 SWAP DETECTED\nWallet: Dev wallet 1 (5CEb...SPAG)\nSwapped: GP -> STONK\nTrade size: unknown\nBought token: STONK (STONK)\nCA: 6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx\nhttps://solscan.io/tx/4E9w6uKP9MyJU1bKQNxQDx6LizjYH1VG4ChQWdkofdsYYX3f3Wa7yUAQpmt7xQxGn2XtLDt9URwTGRSKGyfDARKr"
+    },
+    {
+      "ts": 1797625708,
+      "type": "wallet",
+      "message": "\ud83d\udcb0 SWAP DETECTED\nWallet: Dev wallet 1 (5CEb...SPAG)\nSwapped: 0.3227 SOL (~$18.53) -> STONK\nTrade size: ~$18.53\nBought token: STONK (STONK)\nCA: 6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx\nhttps://solscan.io/tx/h3zcR3K3ehU6X4M8hRZ4aw2jvBFJqEtZ5nzR6rJqr778PJNz2shed6uTAZU2b7xKftZfsmUujHsemSPCsJMHBnM"
+    },
+    {
+      "ts": 1797625708,
+      "type": "wallet",
+      "message": "\ud83d\udcb0 SWAP DETECTED\nWallet: Dev wallet 1 (5CEb...SPAG)\nSwapped: BP -> STONK\nTrade size: unknown\nBought token: STONK (STONK)\nCA: 6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx\nhttps://solscan.io/tx/5FwCbGTLryQYaoMDVrjGQjPKPxDC1tHqSfkbCQF2sMHR8ZatvzogKEcbPRJJifis5TqqN4XrPcRidTE6FrVC79M8"
+    },
+    {
+      "ts": 1797625707,
+      "type": "wallet",
+      "message": "\ud83d\udcb0 SWAP DETECTED\nWallet: Dev wallet 1 (5CEb...SPAG)\nSwapped: ZEC -> STONK\nTrade size: unknown\nBought token: STONK (STONK)\nCA: 6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx\nhttps://solscan.io/tx/5mQCNZYNRo5NWi53YbqWXFTvxDgzfB3isSkb5imn6YPBWyFtgVTzdmKFPWEDurYcqECBfzWY7vCTFqMKZKwzbrzN"
+    },
     {
       "ts": 1797610023,
       "type": "outcome",
@@ -217,136 +347,6 @@
       "ts": 1797587983,
       "type": "outcome",
       "message": "\ud83d\udd34 apeonx (X) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1797587983,
-      "type": "outcome",
-      "message": "\ud83d\udd34 MIMICOIN (MIMI) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1797587982,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Effective Optimism (E/OPT) is dropping fast \u2014 down 82%, may be rugging."
-    },
-    {
-      "ts": 1797587981,
-      "type": "outcome",
-      "message": "\ud83d\udd34 A Merry Christmas (AMC) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1797587980,
-      "type": "outcome",
-      "message": "\ud83d\udfe1 effective optimism (e/opt) is holding steady so far (+12%)."
-    },
-    {
-      "ts": 1797587979,
-      "type": "scanner",
-      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\nGemification (Gem)\nOpportunity: 81/100\n\nMOMENTUM     100\nSAFETY       75\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$21,831, 109 min since pool creation\n\u2022 Up +108% in the last hour, ~$40,681 in 24h volume (1.9x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Moderate, 25/100):\n\u2022 top 10 holders own 53% of supply (concentrated)\n\nCA: B6eNnASqrYJzP6sskKWLP3yvBJU7kdotEjp3AaUYXorj\nhttps://dexscreener.com/solana/B6eNnASqrYJzP6sskKWLP3yvBJU7kdotEjp3AaUYXorj\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
-    },
-    {
-      "ts": 1797587978,
-      "type": "scanner",
-      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\nECOIN (E)\nOpportunity: 86/100\n\nMOMENTUM     100\nSAFETY       90\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$44,265, 77 min since pool creation\n\u2022 Up +246% in the last hour, ~$191,083 in 24h volume (4.3x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Low, 10/100):\n\u2022 top 10 holders own 49% of supply\n\nCA: HXHe7uBcnprUa2baewwySRWnJqF7dyGifCpBh7zeqput\nhttps://dexscreener.com/solana/HXHe7uBcnprUa2baewwySRWnJqF7dyGifCpBh7zeqput\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
-    },
-    {
-      "ts": 1797587977,
-      "type": "scanner",
-      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\nIBM Bob (Bob)\nOpportunity: 86/100\n\nMOMENTUM     100\nSAFETY       90\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$27,394, 73 min since pool creation\n\u2022 Up +118% in the last hour, ~$52,747 in 24h volume (1.9x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Low, 10/100):\n\u2022 top 10 holders own 45% of supply\n\nCA: 5CBCBepXM8na9C1E6UMHfbjm1djhTAUBNqkcgP5KT9J\nhttps://dexscreener.com/solana/5CBCBepXM8na9C1E6UMHfbjm1djhTAUBNqkcgP5KT9J\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
-    },
-    {
-      "ts": 1797587977,
-      "type": "scanner",
-      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\n\u50cf\u7d20\u8c37 (pixel)\nOpportunity: 86/100\n\nMOMENTUM     100\nSAFETY       90\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$46,637, 72 min since pool creation\n\u2022 Up +331% in the last hour, ~$170,873 in 24h volume (3.7x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Low, 10/100):\n\u2022 top 10 holders own 48% of supply\n\nCA: GsAh3KUDwYu6JDR3UKyAvkZZnsUKqWjNnNyy6bK5KN15\nhttps://dexscreener.com/solana/GsAh3KUDwYu6JDR3UKyAvkZZnsUKqWjNnNyy6bK5KN15\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
-    },
-    {
-      "ts": 1797587975,
-      "type": "scanner",
-      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\nSo Did Jesus (Jesus)\nOpportunity: 86/100\n\nMOMENTUM     100\nSAFETY       90\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$22,615, 69 min since pool creation\n\u2022 Up +356% in the last hour, ~$89,400 in 24h volume (4.0x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Low, 10/100):\n\u2022 top 10 holders own 49% of supply\n\nCA: C996rCVGKeMSgiNCGhg7X1WEhpWYGw6jffDyBXrvhUTF\nhttps://dexscreener.com/solana/C996rCVGKeMSgiNCGhg7X1WEhpWYGw6jffDyBXrvhUTF\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
-    },
-    {
-      "ts": 1797587974,
-      "type": "wallet",
-      "message": "\ud83d\udcb0 SWAP DETECTED\nWallet: Dev wallet 1 (5CEb...SPAG)\nSwapped: ANTHROPIC -> STONK\nTrade size: unknown\nBought token: STONK (STONK)\nCA: 6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx\nhttps://solscan.io/tx/5zSs8TabdXF3sh1qeMyJe4z8FC4zHRWHV7UfYGTf7RBEVhyhJQWTnzcWeahMspiCxBsP4qQYEmKKhWhgthZLhVUE"
-    },
-    {
-      "ts": 1797564755,
-      "type": "outcome",
-      "message": "\ud83d\udd34 A Merry Christmas (AMC) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1797564755,
-      "type": "outcome",
-      "message": "\ud83d\udfe1 effective optimism (e/opt) is holding steady so far (+24%)."
-    },
-    {
-      "ts": 1797564754,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Doctor Doom (DOOM) is dropping fast \u2014 down 91%, may be rugging."
-    },
-    {
-      "ts": 1797564753,
-      "type": "outcome",
-      "message": "\ud83d\udd34 A Merry Christmas (AMC) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1797564753,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Claude the Golden Retriever (Claude) is dropping fast \u2014 down 93%, may be rugging."
-    },
-    {
-      "ts": 1797564752,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Nekocoin (NEKO) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1797564751,
-      "type": "outcome",
-      "message": "\ud83d\udd34 TryNoah.ai (NOAH) is dropping fast \u2014 down 100%, may be rugging."
-    },
-    {
-      "ts": 1797564750,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Achi (Achi) turned out to be a rug \u2014 liquidity dropped 100% over 24h."
-    },
-    {
-      "ts": 1797564750,
-      "type": "outcome",
-      "message": "\ud83d\udd34 TwoStrangers (TWO) turned out to be a rug \u2014 liquidity dropped 100% over 24h."
-    },
-    {
-      "ts": 1797564749,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Xmas Dragon (XmasDragon) turned out to be a rug \u2014 liquidity dropped 100% over 24h."
-    },
-    {
-      "ts": 1797564748,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Blanda (Blanda) turned out to be a rug \u2014 liquidity dropped 100% over 24h."
-    },
-    {
-      "ts": 1797564748,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Brok on Bitcoin (BROKBTC) turned out to be a rug \u2014 liquidity dropped 100% over 24h."
-    },
-    {
-      "ts": 1797564747,
-      "type": "outcome",
-      "message": "\ud83d\udd34 AgenC (AgenC) turned out to be a rug \u2014 liquidity dropped 100% over 24h."
-    },
-    {
-      "ts": 1797564746,
-      "type": "outcome",
-      "message": "\ud83d\udd34 Virus\ud83e\udda0 (COVID-19\ud83d\ude37) turned out to be a rug \u2014 liquidity dropped 100% over 24h."
-    },
-    {
-      "ts": 1797564745,
-      "type": "scanner",
-      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 STRONG\nCatecoin (CATE)\nOpportunity: 86/100\n\nMOMENTUM     100\nSAFETY       90\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$30,984, 125 min since pool creation\n\u2022 Up +101% in the last hour, ~$84,186 in 24h volume (2.7x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Low, 10/100):\n\u2022 top 10 holders own 42% of supply\n\nCA: Gk9wj9C6oMBiLZMA5paaQALvwVhSBXwEKRjoKX23qbaD\nhttps://dexscreener.com/solana/Gk9wj9C6oMBiLZMA5paaQALvwVhSBXwEKRjoKX23qbaD\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
-    },
-    {
-      "ts": 1797564743,
-      "type": "scanner",
-      "message": "\ud83d\udcc8 COIN WORTH LOOKING AT \u2014 INTERESTING\nOllie (Ollie)\nOpportunity: 77/100\n\nMOMENTUM     87\nSAFETY       75\nLIQUIDITY    100\nSMART MONEY  0\n\nWHY:\n\u2022 Liquidity ~$37,275, 103 min since pool creation\n\u2022 Up +58% in the last hour, ~$101,816 in 24h volume (2.7x liquidity \u2014 real trading, not just noise)\n\u2022 Creator has not been selling this token\n\nRISKS (Moderate, 25/100):\n\u2022 top 10 holders own 67% of supply (concentrated)\n\nCA: D2Q1cPcYfuqEM8guPMqL65um1EpMYvHbLxzuVvt9rpJm\nhttps://dexscreener.com/solana/D2Q1cPcYfuqEM8guPMqL65um1EpMYvHbLxzuVvt9rpJm\n\u26a0\ufe0f Not financial advice \u2014 this only means it clears basic traction filters. Do your own check before anything else."
     }
   ]
 }
