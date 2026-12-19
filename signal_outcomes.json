@@ -1372,7 +1372,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "GsAh3KUDwYu6JDR3UKyAvkZZnsUKqWjNnNyy6bK5KN15": {
@@ -1388,7 +1389,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "5CBCBepXM8na9C1E6UMHfbjm1djhTAUBNqkcgP5KT9J": {
@@ -1404,7 +1406,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "HXHe7uBcnprUa2baewwySRWnJqF7dyGifCpBh7zeqput": {
@@ -1420,7 +1423,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "B6eNnASqrYJzP6sskKWLP3yvBJU7kdotEjp3AaUYXorj": {
@@ -1436,7 +1440,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "Gnr36v3gCh68UikUco68vVktuECTm9pGnN5Ug6ymuGpk": {
@@ -1850,7 +1855,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "5ESkE6PZeMoxEyAST4kyhC5o5tehHNq6NDtnSCQUJ2KW": {
     "name": "Effective Optimism",
@@ -1863,7 +1871,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "9Ezywv8t7Ty6vVM4Nsse3brttVGfZUgT84C9rT6GMVAu": {
     "name": "steve coin",
@@ -1876,7 +1887,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "GoKhriYRpZfNjyYfeFJjFhABJ4o62mp9Gfhiz8sSZDa8": {
     "name": "Catecoin",
@@ -1889,7 +1903,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "DRwrHhGvUZVk91P5krpMNPKwCHLDQEf7ExGjdBMCER1c": {
     "name": "steve coin",
@@ -1902,13 +1919,84 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "5KN3tmtppDYD3dDzUDCMrUc2NnJsFEhDJrkHDabxmpgD": {
     "name": "Santa Claus",
     "symbol": "Santa",
     "flagged_ts": 1797669569,
     "liquidity_at_flag": 33741.90669795952,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
+  },
+  "8f3EF1wwtmeVG2R5f7nDVq7zwfNirj9TRqVVPe4bHvYM": {
+    "name": "SOWHOSRIGHT",
+    "symbol": "WHOSRIGHT",
+    "flagged_ts": 1797691056,
+    "liquidity_at_flag": 20365.884897347496,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "HnAhhJCSnzemmDMKb13jkaQb4wnqSu4K89oCrccJiQLF": {
+    "name": "Inutility",
+    "symbol": "INUTILITY",
+    "flagged_ts": 1797691057,
+    "liquidity_at_flag": 20650.237136186843,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "9SiWHGv1SCrJqAjJz9E6VLLXE2zbcmehdfy4ywBm9VkE": {
+    "name": "SKYNET",
+    "symbol": "SKYNET",
+    "flagged_ts": 1797691058,
+    "liquidity_at_flag": 33096.7305014498,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 60,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "AQeKMbgLFePQ1Q7qVDd9NkYH9kF2xtjjTqn1RDUASq3k": {
+    "name": "So Did Jesus",
+    "symbol": "Jesus",
+    "flagged_ts": 1797691060,
+    "liquidity_at_flag": 27589.5628183692,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "4gxQqtptFEzhiS8ip5ZwhmSWR2L1LmVD7gnpL5drAzv3": {
+    "name": "MIMICOIN",
+    "symbol": "MIMI",
+    "flagged_ts": 1797691061,
+    "liquidity_at_flag": 49971.77911521736,
     "breakdown": {
       "MOMENTUM": 100,
       "SAFETY": 90,
