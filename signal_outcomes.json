@@ -1321,7 +1321,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "BKxkxeDgTSpfdRfhxSagRAUSvPfDqaK85EBrMYo982Xd": {
@@ -1337,7 +1338,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "3pFhYK2maQYyVfuNJDs6FgutLPaMhfvR6PbZco5ppump": {
@@ -1353,7 +1355,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "26bac63r4WDK1chpuCX5epg7RoCntNEzwML77j8KpC7p": {
@@ -1369,7 +1372,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "DCAE4ZfEVXhGgeojyCXtWWz73WnYDCb67sZWTcU1on2V": {
@@ -1385,7 +1389,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "EHn4UzJWjFX6b3buU5RcLZsQh4YeGekGP5M3aUq1Y4aC": {
@@ -1624,7 +1629,8 @@
       "SMART MONEY": 0
     },
     "checkpoints_done": [
-      "60m"
+      "60m",
+      "240m"
     ]
   },
   "2AQyxQd1kQPRFcmB7VSAo3WsCsszUSsKodXeBfSr5WG1": {
@@ -1639,7 +1645,8 @@
       "SMART MONEY": 0
     },
     "checkpoints_done": [
-      "60m"
+      "60m",
+      "240m"
     ]
   },
   "C7tydRQtMpHGE5N3nETfPFA1QxEzzR2nRWEkkWGDLoHF": {
@@ -1654,7 +1661,8 @@
       "SMART MONEY": 0
     },
     "checkpoints_done": [
-      "60m"
+      "60m",
+      "240m"
     ]
   },
   "9ir3zBKUFCanCnMCMVJenEn8gRsLgExL8paULSGe1jf3": {
@@ -1669,7 +1677,8 @@
       "SMART MONEY": 0
     },
     "checkpoints_done": [
-      "60m"
+      "60m",
+      "240m"
     ]
   },
   "DjvLfFtWdMT3nr3XxJeh31fsuZm71vfMEDzwwK6uGGzj": {
@@ -1683,7 +1692,9 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m"
+    ]
   },
   "FndHxZ6Wthp4dEd63W7cep32Exfd5srcEEmAH2vXW33R": {
     "name": "Quantum Resistant Ledger",
@@ -1696,7 +1707,9 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m"
+    ]
   },
   "E7KfsFD21rnt3KPrQPgWAwqMapNgvbniWjXQ9xwBw6MK": {
     "name": "WoW Token",
@@ -1709,7 +1722,9 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m"
+    ]
   },
   "5Xa5xcJrYKzrpcq4Tcb5CLXvHF1js1qWKYAmbRtDx1Mb": {
     "name": "Blanda",
@@ -1722,7 +1737,9 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m"
+    ]
   },
   "GSjezPr3CSUS3LGHgSgPSL81yy5wfmc4dT6ueciHqRZ5": {
     "name": "Hassha",
@@ -1735,7 +1752,9 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m"
+    ]
   },
   "4Ye2g4ZdQA527ftS6VH8TyHKAn8MxzSrnPxqVtBeP1t4": {
     "name": "Artificial Golden Intelligence",
@@ -1748,7 +1767,9 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m"
+    ]
   },
   "9HL2QeAMNjZP4zW54NyVSEFvQ18unEWSHMzps429B82q": {
     "name": "MIMICOIN",
@@ -1761,13 +1782,121 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m"
+    ]
   },
   "HSupnEnutGtJw24udHhaqNwczg9vD8MjY1Xyb1UM93E3": {
     "name": "Pudgy Penguins",
     "symbol": "PENGU",
     "flagged_ts": 1797637760,
     "liquidity_at_flag": 64243.41408450053,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": [
+      "60m"
+    ]
+  },
+  "5hpZhBNqCvQAQdf6pzQMYsp5EsJYtBypzh36x3ygAM3g": {
+    "name": "Coinbase Wrapped BTC",
+    "symbol": "cbBTC",
+    "flagged_ts": 1797648258,
+    "liquidity_at_flag": 45123.09470912752,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "C7pVWx7pSHbxPQZx61iyghoMnGvNYcPAFAJuaRrmcBud": {
+    "name": "Marvel Avengers: Doomsday",
+    "symbol": "DOOMSDAY",
+    "flagged_ts": 1797648258,
+    "liquidity_at_flag": 51848.72485291088,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump": {
+    "name": "Smartest Country",
+    "symbol": "SC",
+    "flagged_ts": 1797648259,
+    "liquidity_at_flag": 17063.574629998882,
+    "breakdown": {
+      "MOMENTUM": 63,
+      "SAFETY": 90,
+      "LIQUIDITY": 85,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "9wsgzPRLh4oCceG9Q5B4Xfe11yxh8oTT2e7s7Gngs4xV": {
+    "name": "Effective Optimism",
+    "symbol": "e/opt",
+    "flagged_ts": 1797648259,
+    "liquidity_at_flag": 20402.62441578399,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "75Nf61A5HEA4mRMY7GX585N3PyeVaNspGzgCFDaY2uyA": {
+    "name": "The Roblox Dev",
+    "symbol": "TRD",
+    "flagged_ts": 1797648260,
+    "liquidity_at_flag": 20529.14642797476,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "873DjjtuSc9vfAzNWg5rvbbAR4ANSQTka12X6Usupfmb": {
+    "name": "Russia Allows BTC",
+    "symbol": "RU OKs BTC",
+    "flagged_ts": 1797648260,
+    "liquidity_at_flag": 28187.681234383177,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "3ANsni3nfL4WvbsQ2BXJudZe47NtETUiDFg56pT1PfXm": {
+    "name": "Hassha",
+    "symbol": "HASH",
+    "flagged_ts": 1797648261,
+    "liquidity_at_flag": 43546.99966153834,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "7iWdsTmPCnYHV6nzoRyDYKEPzQuHVbKXXixdCm6LQNkN": {
+    "name": "Blanda",
+    "symbol": "Blanda",
+    "flagged_ts": 1797648261,
+    "liquidity_at_flag": 38678.173368617354,
     "breakdown": {
       "MOMENTUM": 100,
       "SAFETY": 90,
