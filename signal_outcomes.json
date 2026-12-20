@@ -1797,7 +1797,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "HnAhhJCSnzemmDMKb13jkaQb4wnqSu4K89oCrccJiQLF": {
@@ -1813,7 +1814,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "9SiWHGv1SCrJqAjJz9E6VLLXE2zbcmehdfy4ywBm9VkE": {
@@ -1829,7 +1831,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "AQeKMbgLFePQ1Q7qVDd9NkYH9kF2xtjjTqn1RDUASq3k": {
@@ -1845,7 +1848,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "4gxQqtptFEzhiS8ip5ZwhmSWR2L1LmVD7gnpL5drAzv3": {
@@ -1861,7 +1865,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "3eHqposuWhGuz9Z5LL8BW6vvsqQmKSunxU4GLxPG1p1e": {
@@ -2387,7 +2392,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "5nLHDqC85rMnwyLGWT7mjeSLyDNRHWmzArCvBtyYuyd6": {
     "name": "SKYNET",
@@ -2400,13 +2408,58 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "Husfi5Rxkg9L8ZDTCvDQbRGB6jGcwDsEJiRVrrdSwE2D": {
     "name": "Pino",
     "symbol": "PINO",
     "flagged_ts": 1797762444,
     "liquidity_at_flag": 31728.280241930523,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
+  },
+  "8j3X1KTx7vAWDYkJDGY2kBackmi1VWEG4uYau2ueMuwn": {
+    "name": "SKYNET",
+    "symbol": "SKYNET",
+    "flagged_ts": 1797781514,
+    "liquidity_at_flag": 57061.33196583428,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 60,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "DFH4ZCsM1PvKE5ByiYmso8Kr4N5mGqtPYAR8Q8iPdHbi": {
+    "name": "Xmas Bernard",
+    "symbol": "ANSEM",
+    "flagged_ts": 1797781515,
+    "liquidity_at_flag": 63217.48779975488,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "GHPKY1PTaBfojWKrzQBgcaMWEEgAiveryPPNSSmgBTeq": {
+    "name": "NVIDIA MEME Token",
+    "symbol": "NVIDIA",
+    "flagged_ts": 1797781516,
+    "liquidity_at_flag": 33094.88725323041,
     "breakdown": {
       "MOMENTUM": 100,
       "SAFETY": 90,
