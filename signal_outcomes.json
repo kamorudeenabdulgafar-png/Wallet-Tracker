@@ -2630,7 +2630,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "DNA9TgRr2otGJeNT84DEYPkioMopKCocQjatHDgGh3zc": {
@@ -2646,7 +2647,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "CrhQDo7BB9dyAeRu4QRdVV9c4rP3sg4o7ukMioXPpump": {
@@ -2662,7 +2664,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "44Gt1V1KANKhMQDgETGZNJPW8jZDr2KGSjmBevLo7vyw": {
@@ -2678,7 +2681,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "ADxRM2NQ5WqYrVp2wVSX3L49WnZguDpBS1D3Rpwad4ov": {
@@ -2694,7 +2698,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "F9UYcAvVx5b26PRgCE8PyijFjeo2B8y9bep33Fcttnr": {
@@ -2710,7 +2715,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "Ge1U56wwA1MA57eehTsujooYDvT1owkBhmszSu43xjNt": {
@@ -2726,7 +2732,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "EsZEQap9EFK5dbPzhC4zXMgkiwkGvEeY2Tr3qfpFrGQM": {
@@ -3044,7 +3051,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "J4H67mmxRRoBsNdHd1rBKp9NDMdXdd4a4BenhEovwoSw": {
     "name": "Lampos",
@@ -3057,7 +3067,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "8CtyK33g9e6gBAVYj1adVPUbb56tqer1JR8keYzjAb3T": {
     "name": "Pilly",
@@ -3070,7 +3083,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump": {
     "name": "Solana Cash",
@@ -3083,7 +3099,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "5sWRWsmA9Nba298vHT21zgeBfipTtWKSFgJ8fMbR4mHt": {
     "name": "Wow",
@@ -3096,7 +3115,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "F7XhiYAx83y566UjadXVAvKi8jFV2FDv45NkSHf4ZQCH": {
     "name": "\u30ad\u30dc\u30a6",
@@ -3106,6 +3128,61 @@
     "breakdown": {
       "MOMENTUM": 100,
       "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
+  },
+  "B11oUUTZiY6sDyApnkPoyJyrXH1N3GzMn6AXbeVRjEgN": {
+    "name": "\uc194\ub77c\ub098",
+    "symbol": "\uc194\ub77c\ub098",
+    "flagged_ts": 1797939639,
+    "liquidity_at_flag": 43949.83613400003,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "9GruD944VjxPCSyq7Zs5P8uC46mE6axPK1wnh36yMgkx": {
+    "name": "Quantum Bitcoin",
+    "symbol": "QBTC",
+    "flagged_ts": 1797939640,
+    "liquidity_at_flag": 19940.523356561956,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "Dgxmh24rxzRsbdC8JjoCppRE8qqt8foM63SQxvm3A3dW": {
+    "name": "\ubc08\ucf54\uc778",
+    "symbol": "\ubc08\ucf54\uc778",
+    "flagged_ts": 1797939642,
+    "liquidity_at_flag": 24654.050868408383,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "BF97XmGExeL57mkLSxQPUKC6dLyLn7bYZF2Zs2dH3Tzc": {
+    "name": "Warren Edward Buffett",
+    "symbol": "Buffett",
+    "flagged_ts": 1797939642,
+    "liquidity_at_flag": 21102.935760763532,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
