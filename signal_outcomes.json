@@ -3038,7 +3038,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "4NctDQzu4i8ezH7pBJB9zYxV44jdVHvVUQ325GqA6r1j": {
@@ -3054,7 +3055,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "BsuYoe1TL1BJ44PoKXAQsoFbZCWofcV8V2HbGxvfpump": {
@@ -3070,7 +3072,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "6hBaHz1MRa3h5cv5WVdhNvKfMFTSkn1zspUKQ1UZpump": {
@@ -3086,7 +3089,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "CHSxzvBwpiwzkUkQQEhNY1GKUTyvwxMGpni1zShwMDha": {
@@ -3102,7 +3106,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "BwGfC5KrRz1RsuaV6uJ9PEKoK6EWMDQFxCFdSkvmsLRC": {
@@ -3340,7 +3345,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "6FZQmWpojMgGoapJbGZKA8EzKgFQk5Xi2eZCPouov8Tp": {
     "name": "CHIPS",
@@ -3353,7 +3361,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "C9bnBYHGFGs6sAhCKT7WaaoBCVP5m1PcYRtL5c7GTQ24": {
     "name": "Qavvi",
@@ -3366,7 +3377,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "ieq5Bpfxqijsz876vWrcJdBBAo6gBHDmAmsQncQKGK5": {
     "name": "zpad",
@@ -3377,6 +3391,61 @@
       "MOMENTUM": 100,
       "SAFETY": 90,
       "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
+  },
+  "FHB1dNFbYc8VozQnCGigvnDUCeiU9wq1NvA2rGUsKNYr": {
+    "name": "Supernatural Intelligence",
+    "symbol": "SI",
+    "flagged_ts": 1798063672,
+    "liquidity_at_flag": 18221.431650198865,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 60,
+      "LIQUIDITY": 91,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump": {
+    "name": "GPRO",
+    "symbol": "GPRO",
+    "flagged_ts": 1798063673,
+    "liquidity_at_flag": 55881.73694437459,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 100,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "Ff2XVnbBmmGZcMBvtoZJ92VB3w43drYGAmC2Muy5FcDS": {
+    "name": "Christmas Musk",
+    "symbol": "Santa Musk",
+    "flagged_ts": 1798063674,
+    "liquidity_at_flag": 72507.04262932087,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 60,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "6VKRtSDCpVrh8kJm46JhYRtG3y5f7bvVcq7eWnJHxcEC": {
+    "name": "Merry Christmas",
+    "symbol": "Christmas",
+    "flagged_ts": 1798063675,
+    "liquidity_at_flag": 19199.706458639586,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 96,
       "SMART MONEY": 0
     },
     "checkpoints_done": []
