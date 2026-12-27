@@ -1,55 +1,4 @@
 {
-  "8j3X1KTx7vAWDYkJDGY2kBackmi1VWEG4uYau2ueMuwn": {
-    "name": "SKYNET",
-    "symbol": "SKYNET",
-    "flagged_ts": 1797781514,
-    "liquidity_at_flag": 57061.33196583428,
-    "breakdown": {
-      "MOMENTUM": 100,
-      "SAFETY": 60,
-      "LIQUIDITY": 100,
-      "SMART MONEY": 0
-    },
-    "checkpoints_done": [
-      "60m",
-      "240m",
-      "1440m"
-    ]
-  },
-  "DFH4ZCsM1PvKE5ByiYmso8Kr4N5mGqtPYAR8Q8iPdHbi": {
-    "name": "Xmas Bernard",
-    "symbol": "ANSEM",
-    "flagged_ts": 1797781515,
-    "liquidity_at_flag": 63217.48779975488,
-    "breakdown": {
-      "MOMENTUM": 100,
-      "SAFETY": 75,
-      "LIQUIDITY": 100,
-      "SMART MONEY": 0
-    },
-    "checkpoints_done": [
-      "60m",
-      "240m",
-      "1440m"
-    ]
-  },
-  "GHPKY1PTaBfojWKrzQBgcaMWEEgAiveryPPNSSmgBTeq": {
-    "name": "NVIDIA MEME Token",
-    "symbol": "NVIDIA",
-    "flagged_ts": 1797781516,
-    "liquidity_at_flag": 33094.88725323041,
-    "breakdown": {
-      "MOMENTUM": 100,
-      "SAFETY": 90,
-      "LIQUIDITY": 100,
-      "SMART MONEY": 0
-    },
-    "checkpoints_done": [
-      "60m",
-      "240m",
-      "1440m"
-    ]
-  },
   "3Fips73GnbhL8dAWsVRXSwyooUK3mDudQ9JmiDodX3MQ": {
     "name": "Instar",
     "symbol": "INSTAR",
@@ -2494,7 +2443,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "DdQPdbucjmjhcQcR3RYiETmTM6fX5CqYseaTUmmTfWGM": {
@@ -2510,7 +2460,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "DP4e8zbGcviNEkTGkcUzCh6e64uHERHKUaPCArsi7Wxw": {
@@ -2526,7 +2477,8 @@
     },
     "checkpoints_done": [
       "60m",
-      "240m"
+      "240m",
+      "1440m"
     ]
   },
   "DNvsKjfmyLu5q5Tf8A2rLkzTHpmoX6iWcriNxewyPj6x": {
@@ -2796,7 +2748,10 @@
       "LIQUIDITY": 65,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "2J2uv2zwpv9tTNZ3dRC29ueSmAezykN2XnWoaGRKgRiz": {
     "name": "Baby Hedwig",
@@ -2809,7 +2764,10 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "BEb914nC1tdrBKVbR5nStNctVgdPKzkQzbPHWkECaazk": {
     "name": "Solana 2099",
@@ -2822,13 +2780,71 @@
       "LIQUIDITY": 100,
       "SMART MONEY": 0
     },
-    "checkpoints_done": []
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
   },
   "Fj4e45ukG4o8d2apiX5Kjc7fntBMG6hBxkmbXAmW6gUJ": {
     "name": "Inferon AI",
     "symbol": "INFR",
     "flagged_ts": 1798382974,
     "liquidity_at_flag": 26947.471514508572,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": [
+      "60m",
+      "240m"
+    ]
+  },
+  "CY3eZ7rm14jDVpE4bgNkmWYw7EXA9ShnMBDtcXWDtmwr": {
+    "name": "White Mountain Ermine",
+    "symbol": "Ermine",
+    "flagged_ts": 1798398785,
+    "liquidity_at_flag": 47919.90145989937,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 90,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "26KpDEUEJEm15DnyTC48pgVYxQdYknjjXQTScoa1DHTJ": {
+    "name": "2027 Hero Sheep",
+    "symbol": "\ud83d\udc11 2027",
+    "flagged_ts": 1798398786,
+    "liquidity_at_flag": 62590.67256896057,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 60,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "E8zXtFKTJ9tjUPyzx7gD72j6JXtbJLjUrmtRgkz2Fodx": {
+    "name": "Baby Hedwig",
+    "symbol": "Hedwig",
+    "flagged_ts": 1798398787,
+    "liquidity_at_flag": 24179.090048761973,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "checkpoints_done": []
+  },
+  "8JPFjFDwHrMpy3bGyaDPSkaLGXn7FUAWJrp1QGg7kjrC": {
+    "name": "Solana Classic",
+    "symbol": "SOLC",
+    "flagged_ts": 1798398789,
+    "liquidity_at_flag": 27642.617875121694,
     "breakdown": {
       "MOMENTUM": 100,
       "SAFETY": 75,
