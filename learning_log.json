@@ -1,31 +1,5 @@
 [
   {
-    "name": "offer cat",
-    "symbol": "offer",
-    "category": "fading",
-    "change_pct": -26.9,
-    "breakdown": {
-      "MOMENTUM": 79,
-      "SAFETY": 90,
-      "LIQUIDITY": 78,
-      "SMART MONEY": 0
-    },
-    "ts": 1795999566
-  },
-  {
-    "name": "Artcoin",
-    "symbol": "Artcoin",
-    "category": "rug",
-    "change_pct": -100.0,
-    "breakdown": {
-      "MOMENTUM": 100,
-      "SAFETY": 90,
-      "LIQUIDITY": 100,
-      "SMART MONEY": 0
-    },
-    "ts": 1795999567
-  },
-  {
     "name": "Artcoin",
     "symbol": "Artcoin",
     "category": "rug",
@@ -3898,5 +3872,31 @@
       "SMART MONEY": 0
     },
     "ts": 1798798341
+  },
+  {
+    "name": "United Gold Reserve",
+    "symbol": "UGR",
+    "category": "rug",
+    "change_pct": -100.0,
+    "breakdown": {
+      "MOMENTUM": 100,
+      "SAFETY": 75,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "ts": 1798827347
+  },
+  {
+    "name": "365/365",
+    "symbol": "365",
+    "category": "rug",
+    "change_pct": -94.3,
+    "breakdown": {
+      "MOMENTUM": 94,
+      "SAFETY": 60,
+      "LIQUIDITY": 100,
+      "SMART MONEY": 0
+    },
+    "ts": 1798827348
   }
 ]
